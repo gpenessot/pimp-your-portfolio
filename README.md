@@ -4,39 +4,46 @@
 
 Ton GitHub ne te vend pas, ce repo t'aide à changer ça :)
 
+<p align="center">
+  <a href="https://www.mes-formations-data.fr/hard-mode?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=pimp-your-portfolio&amp;utm_content=hard-mode-pill"><img src="assets/pill-hard-mode.svg" alt="Hard Mode 1:1" height="30" /></a>
+  <a href="https://pim.ms/t8Oupvs"><img src="assets/pill-datagyver.svg" alt="Newsletter DataGyver · 1 500+ abonnés" height="30" /></a>
+  <a href="https://www.mes-formations-data.fr/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=pimp-your-portfolio&amp;utm_content=site-pill"><img src="assets/pill-site.svg" alt="mes-formations-data.fr" height="30" /></a>
+</p>
+
 ---
 
-## Table des matières
+<details>
+<summary><b>Table des matières</b></summary>
 
-- [Le problème](#le-problème)
-- [Ce que contient ce repo](#ce-que-contient-ce-repo-gratuit)
+- [Le problème](#le-probleme)
+- [Ce que contient ce repo](#ce-que-contient)
 - [Comment l'utiliser](#comment-lutiliser)
-- [Qui suis-je ?](#qui-suis-je-)
-- [🔬 Data Scientist](#-data-scientist-5-projets)
+- [Qui suis-je ?](#qui-suis-je)
+- [🔬 Data Scientist](#data-scientist)
   - [1. Prédiction de Churn Client - Télécoms](#1-prédiction-de-churn-client---télécoms)
   - [2. Détection de Fraude Bancaire Temps Réel](#2-détection-de-fraude-bancaire-temps-réel)
   - [3. Optimisation Prix E-commerce](#3-optimisation-prix-e-commerce)
   - [4. Analyse Sentiment Avis Produits](#4-analyse-sentiment-avis-produits)
   - [5. Prévision Consommation Énergétique](#5-prévision-consommation-énergétique)
-- [📊 Data Analyst](#-data-analyst-5-projets)
+- [📊 Data Analyst](#data-analyst)
   - [6. Dashboard KPIs E-commerce](#6-dashboard-kpis-e-commerce)
   - [7. Analyse Cohortes Application Mobile](#7-analyse-cohortes-application-mobile)
   - [8. Attribution Marketing Multi-Touch](#8-attribution-marketing-multi-touch)
   - [9. People Analytics - Turnover](#9-people-analytics---turnover)
   - [10. Supply Chain Analytics](#10-supply-chain-analytics)
-- [⚙️ Data Engineer](#️-data-engineer-5-projets)
+- [⚙️ Data Engineer](#data-engineer)
   - [11. Pipeline Crypto Trading](#11-pipeline-crypto-trading)
   - [12. ETL Open Data Gouvernement](#12-etl-open-data-gouvernement)
   - [13. Streaming Bluesky Analytics](#13-streaming-bluesky-analytics)
   - [14. Data Quality Platform](#14-data-quality-platform)
   - [15. Modern Data Stack Local](#15-modern-data-stack-local)
-- [💡 Conseils pour Réussir](#-conseils-pour-réussir)
-- [Tu veux aller plus loin ?](#tu-veux-aller-plus-loin-)
-- [🔗 Ressources Complémentaires](#-ressources-complémentaires)
+- [💡 Conseils pour Réussir](#conseils)
+- [Tu veux aller plus loin ?](#aller-plus-loin)
+- [🔗 Ressources Complémentaires](#ressources)
 
----
+</details>
 
-## Le problème
+<p align="center"><a id="le-probleme"></a><img src="assets/heading-le-probleme.svg" alt="Le problème" width="100%" /></p>
 
 La plupart des GitHub de data analysts et data scientists tiennent en :
 - des repos "test" ou "titanic_kaggle"
@@ -46,9 +53,7 @@ La plupart des GitHub de data analysts et data scientists tiennent en :
 
 Résultat : les recruteurs passent, les opportunités aussi.
 
----
-
-## Ce que contient ce repo (gratuit)
+<p align="center"><a id="ce-que-contient"></a><img src="assets/heading-ce-que-contient.svg" alt="Ce que contient ce repo" width="100%" /></p>
 
 **15 projets data avec de vraies problématiques business**, pas du Titanic.
 
@@ -59,15 +64,43 @@ Chaque projet inclut :
 - Des livrables professionnels attendus
 - Des critères de réussite concrets
 
-| Profil | Projets |
-|---|---|
-| 🔬 **Data Scientist** | Churn télécom · Fraude bancaire · Optimisation prix · Sentiment NLP · Prévision énergie |
-| 📊 **Data Analyst** | KPIs e-commerce · Cohortes mobile · Attribution marketing · People Analytics · Supply Chain |
-| ⚙️ **Data Engineer** | Pipeline crypto · ETL Open Data · Streaming Bluesky · Data Quality Platform · Modern Data Stack |
+<p align="center"><img src="assets/group-ds.svg" alt="Data Scientist · 5 projets" height="28" /></p>
 
----
+<p align="center">
+  <a href="#1-prédiction-de-churn-client---télécoms"><img src="assets/card-01.svg" alt="01 · Churn client télécom : Repérer les clients à risque 3 mois avant leur départ" width="410" /></a>
+  <a href="#2-détection-de-fraude-bancaire-temps-réel"><img src="assets/card-02.svg" alt="02 · Fraude bancaire temps réel : Détecter 95 % des fraudes en moins de 50 ms" width="410" /></a>
+  <br/>
+  <a href="#3-optimisation-prix-e-commerce"><img src="assets/card-03.svg" alt="03 · Optimisation prix e-commerce : +15 % de CA en ajustant les prix à l&#x27;élasticité" width="410" /></a>
+  <a href="#4-analyse-sentiment-avis-produits"><img src="assets/card-04.svg" alt="04 · Sentiment des avis produits : Extraire points forts et faibles de milliers d&#x27;avis" width="410" /></a>
+  <br/>
+  <a href="#5-prévision-consommation-énergétique"><img src="assets/card-05.svg" alt="05 · Prévision énergétique : Prédire la demande électrique à H+1 et H+24" width="410" /></a>
+</p>
 
-## Comment l'utiliser
+<p align="center"><img src="assets/group-da.svg" alt="Data Analyst · 5 projets" height="28" /></p>
+
+<p align="center">
+  <a href="#6-dashboard-kpis-e-commerce"><img src="assets/card-06.svg" alt="06 · Dashboard KPIs e-commerce : Un vrai dashboard de KPIs quand Excel ne suffit plus" width="410" /></a>
+  <a href="#7-analyse-cohortes-application-mobile"><img src="assets/card-07.svg" alt="07 · Cohortes app mobile : Comprendre pourquoi 60 % des users partent après J+1" width="410" /></a>
+  <br/>
+  <a href="#8-attribution-marketing-multi-touch"><img src="assets/card-08.svg" alt="08 · Attribution multi-touch : Savoir quel canal convertit pour piloter le budget" width="410" /></a>
+  <a href="#9-people-analytics---turnover"><img src="assets/card-09.svg" alt="09 · People analytics : turnover : Prédire et prévenir les départs (25 % de turnover)" width="410" /></a>
+  <br/>
+  <a href="#10-supply-chain-analytics"><img src="assets/card-10.svg" alt="10 · Supply chain analytics : Réduire ruptures (15 %) et surstocks (30 %)" width="410" /></a>
+</p>
+
+<p align="center"><img src="assets/group-de.svg" alt="Data Engineer · 5 projets" height="28" /></p>
+
+<p align="center">
+  <a href="#11-pipeline-crypto-trading"><img src="assets/card-11.svg" alt="11 · Pipeline crypto trading : Pipeline historique et live pour 50+ cryptos" width="410" /></a>
+  <a href="#12-etl-open-data-gouvernement"><img src="assets/card-12.svg" alt="12 · ETL open data gouv : Unifier les données publiques dans un warehouse" width="410" /></a>
+  <br/>
+  <a href="#13-streaming-bluesky-analytics"><img src="assets/card-13.svg" alt="13 · Streaming Bluesky : Sentiment en temps réel sur les sujets tendance" width="410" /></a>
+  <a href="#14-data-quality-platform"><img src="assets/card-14.svg" alt="14 · Data quality platform : Monitorer la qualité data au lieu de debugger" width="410" /></a>
+  <br/>
+  <a href="#15-modern-data-stack-local"><img src="assets/card-15.svg" alt="15 · Modern data stack local : Une stack data complète qui tourne sur un laptop" width="410" /></a>
+</p>
+
+<p align="center"><a id="comment-lutiliser"></a><img src="assets/heading-comment-lutiliser.svg" alt="Comment l&#x27;utiliser" width="100%" /></p>
 
 1. **Choisis UN projet** qui te motive.
 2. **Crée un dépôt neuf à ton nom** et copies-y le dossier du projet (bouton `Code` → `Download ZIP`, puis copie du dossier).
@@ -77,9 +110,7 @@ Chaque projet inclut :
 
 > Ta version d'un projet vit dans ton dépôt, pas ici : n'ouvre pas de pull request avec tes infos perso sur ce repo. Les PR sont bienvenues pour corriger un lien ou ajouter un dataset ou une API.
 
----
-
-## Qui suis-je ?
+<p align="center"><a id="qui-suis-je"></a><img src="assets/heading-qui-suis-je.svg" alt="Qui suis-je ?" width="100%" /></p>
 
 **Gaël Penessot**, TOP 10 Data Science France (Favikon)
 
@@ -88,9 +119,7 @@ Chaque projet inclut :
 - 💼 30k+ abonnés LinkedIn
 - 📬 Newsletter [DataGyver](https://pim.ms/t8Oupvs) : tips data chaque mois
 
----
-
-## 🔬 DATA SCIENTIST (5 projets)
+<p align="center"><a id="data-scientist"></a><img src="assets/heading-data-scientist.svg" alt="Data Scientist : projets 1 à 5" width="100%" /></p>
 
 ### 1. Prédiction de Churn Client - Télécoms
 
@@ -294,9 +323,7 @@ flowchart LR
 - **API météo** : requests + cache
 - **Deploy** : Docker, FastAPI
 
----
-
-## 📊 DATA ANALYST (5 projets)
+<p align="center"><a id="data-analyst"></a><img src="assets/heading-data-analyst.svg" alt="Data Analyst : projets 6 à 10" width="100%" /></p>
 
 ### 6. Dashboard KPIs E-commerce
 
@@ -498,9 +525,7 @@ flowchart LR
 - **Viz** : great_tables, Plotly
 - **Automation** : Python scripts
 
----
-
-## ⚙️ DATA ENGINEER (5 projets)
+<p align="center"><a id="data-engineer"></a><img src="assets/heading-data-engineer.svg" alt="Data Engineer : projets 11 à 15" width="100%" /></p>
 
 ### 11. Pipeline Crypto Trading
 
@@ -707,9 +732,7 @@ flowchart LR
 - **BI** : Power BI Desktop ou Tableau Public
 - **Containers** : Docker Compose
 
----
-
-## 💡 Conseils pour Réussir
+<p align="center"><a id="conseils"></a><img src="assets/heading-conseils.svg" alt="Conseils pour réussir" width="100%" /></p>
 
 ### 🎯 Choix du Projet
 - **Aligne-toi sur ton objectif** : startup → full-stack, entreprise → spécialisation
@@ -740,21 +763,15 @@ flowchart LR
 - **Blogue** sur dev.to ou Medium
 - **Streame** ton code sur Twitch/YouTube
 
----
-
-## Tu veux aller plus loin ?
+<p align="center"><a id="aller-plus-loin"></a><img src="assets/heading-aller-plus-loin.svg" alt="Tu veux aller plus loin ?" width="100%" /></p>
 
 Ce repo te donne des idées de projets. Mais un projet que tu inventes seul ne ressemble pas à ce qu'on te demande en poste : pas de code hérité, pas de contrainte, personne pour te dire si c'est livrable.
 
-### [Hard Mode](https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=hard-mode)
-
-**Reprendre un projet data en vrac, le remettre en ligne, puis construire le tien.**
-
-Dix semaines. Huit sur un chantier fourni, deux sur ton propre sujet. Tu en sors avec deux dépôts publics, une application déployée, une CI verte et des notes de décision que tu peux défendre en entretien.
+<p align="center">
+  <a href="https://www.mes-formations-data.fr/hard-mode?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=pimp-your-portfolio&amp;utm_content=hard-mode-cta"><img src="assets/hard-mode.svg" alt="Hard Mode, l'anti-bootcamp data en 10 semaines : Git en équipe, software engineering, dev agentique data. Voir le programme et candidater." width="100%" /></a>
+</p>
 
 Pour les data analysts et data scientists qui ont les bases et qui bloquent dès qu'il n'y a plus de guide.
-
-**[Candidater à Hard Mode →](https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=hard-mode-cta)**
 
 ### Plutôt en autonomie ?
 
@@ -764,9 +781,7 @@ Pour les data analysts et data scientists qui ont les bases et qui bloquent dès
 | **Je veux le système complet : GitHub + LinkedIn + stratégie** | [Portfolio Impactant, la formation complète](https://www.mes-formations-data.fr/formation/portfolio-impactant?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=portfolio-impactant) |
 | **Je veux créer des apps Streamlit production-ready** | [Streamlit Unleashed, des apps que les recruteurs bookmarkent](https://www.mes-formations-data.fr/formation/streamlit-unleashed?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=streamlit-unleashed) |
 
----
-
-## 🔗 Ressources Complémentaires
+<p align="center"><a id="ressources"></a><img src="assets/heading-ressources.svg" alt="Ressources complémentaires" width="100%" /></p>
 
 ### APIs Gratuites
 - [Public APIs](https://github.com/public-apis/public-apis) - Liste massive d'APIs
