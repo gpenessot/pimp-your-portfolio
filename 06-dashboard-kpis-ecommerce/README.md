@@ -1,8 +1,8 @@
-# 📊 Dashboard KPIs E-commerce
+# 06 · Dashboard KPIs e-commerce
 
 > Dashboard Power BI professionnel avec KPIs temps réel pour startup e-commerce.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : La startup e-commerce n'a **aucune visibilité** sur ses performances.
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 - **Source** : [Online Retail Dataset - UCI](https://archive.ics.uci.edu/dataset/352/online+retail)
 - **Volume** : 541,909 transactions (1 an)
@@ -21,7 +21,7 @@
 
 ---
 
-## 🎯 KPIs Implémentés
+## KPIs implémentés
 
 **Ventes** :
 - Chiffre d'affaires (jour, mois, année)
@@ -40,7 +40,7 @@
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **ETL** : Python (pandas, SQLAlchemy)
 - **Database** : PostgreSQL (modèle en étoile)
@@ -49,7 +49,7 @@
 
 ---
 
-## 📦 Structure
+## Structure
 
 ```
 06-dashboard-kpis-ecommerce/
@@ -68,7 +68,7 @@
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 - Dashboard < 3s de chargement
 - Actualisation automatique quotidienne
@@ -77,7 +77,7 @@
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [Online Retail UCI](https://archive.ics.uci.edu/dataset/352/online+retail)
 - [Power BI Getting Started](https://learn.microsoft.com/power-bi/)

@@ -1,8 +1,8 @@
-# 🎯 Prédiction de Churn Client - Télécoms
+# 01 · Prédiction de churn client (télécoms)
 
 > Identifier les clients à risque 3 mois avant leur départ pour lancer des actions de rétention.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : L'entreprise de télécommunications perd **25% de ses clients chaque année**.
 
@@ -17,7 +17,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 **Source** : [Telco Customer Churn - IBM](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 
@@ -42,7 +42,7 @@ kaggle datasets download -d blastchar/telco-customer-churn
 
 ---
 
-## 🏗️ Architecture Technique
+## Architecture technique
 
 ```
 ┌──────────────┐    ┌─────────────────┐    ┌────────────┐    ┌─────────┐    ┌───────────┐
@@ -54,7 +54,7 @@ kaggle datasets download -d blastchar/telco-customer-churn
 
 ---
 
-## 📦 Structure du Projet
+## Structure du projet
 
 ```
 01-churn-prediction-telecom/
@@ -102,7 +102,7 @@ kaggle datasets download -d blastchar/telco-customer-churn
 
 ---
 
-## 🚀 Quick Start
+## Démarrage rapide
 
 ### 1. Installation
 
@@ -172,7 +172,7 @@ streamlit run dashboards/streamlit_app.py
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 | Métrique | Objectif | Justification |
 |----------|----------|---------------|
@@ -183,7 +183,7 @@ streamlit run dashboards/streamlit_app.py
 
 ---
 
-## 🛠️ Stack Technique
+## Stack technique
 
 **Machine Learning** :
 - Python 3.10+
@@ -214,7 +214,7 @@ streamlit run dashboards/streamlit_app.py
 
 ---
 
-## 💡 Features Engineering Clés
+## Feature engineering
 
 **Ratios** :
 ```python
@@ -241,7 +241,7 @@ df['tenure_segment'] = pd.cut(df['tenure'], bins=[0, 12, 24, 60, 100],
 
 ---
 
-## 🔧 Gestion du Déséquilibre
+## Gestion du déséquilibre
 
 Le dataset a un déséquilibre (26.5% churn vs 73.5% non-churn).
 
@@ -262,7 +262,7 @@ X_resampled, y_resampled = smote.fit_resample(X, y)
 
 ---
 
-## 📊 Métriques Business
+## Métriques business
 
 **Calcul ROI campagne rétention** :
 ```python
@@ -286,7 +286,7 @@ print(f"ROI : {roi:.1%}")  # 5:1 attendu
 
 ---
 
-## 🚢 Déploiement
+## Déploiement
 
 ### Docker
 
@@ -313,7 +313,7 @@ git push origin main
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 **Datasets** :
 - [Telco Customer Churn - Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
@@ -328,7 +328,7 @@ git push origin main
 
 ---
 
-## 📝 TODO
+## À faire
 
 - [ ] Télécharger dataset Kaggle
 - [ ] Compléter notebooks EDA
@@ -345,7 +345,7 @@ git push origin main
 
 ---
 
-## 👤 Auteur
+## Auteur
 
 > ✏️ À remplacer par tes infos dans ta copie du projet. N'ouvre pas de pull request avec ces changements sur le dépôt d'origine.
 
@@ -356,6 +356,6 @@ git push origin main
 
 ---
 
-## 📄 Licence
+## Licence
 
 MIT License - Libre d'utilisation pour votre portfolio.

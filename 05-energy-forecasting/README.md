@@ -1,8 +1,8 @@
-# ⚡ Prévision Consommation Énergétique
+# 05 · Prévision de consommation énergétique
 
 > Prédire la demande H+1 et H+24 pour éviter 100k€/h de coûts.
 
-## 📊 Problématique
+## Problématique
 
 **Contexte** : Le gestionnaire réseau doit équilibrer production et consommation.
 
@@ -10,20 +10,20 @@
 
 **Objectif** : Prédire la demande à **H+1** et **H+24** avec MAPE < 3%.
 
-## 🗂️ Dataset
+## Données
 
 - **Source** : [Hourly Energy Consumption - Kaggle](https://www.kaggle.com/datasets/robikscube/hourly-energy-consumption)
 - **API Météo** : OpenWeatherMap (gratuit)
 - **Volume** : 10 ans données horaires
 
-## 🛠️ Stack
+## Stack
 
 - Polars (feature engineering temporel)
 - Prophet + LSTM (ensemble models)
 - FastAPI (API prédictions)
 - Grafana (monitoring)
 
-## 🎯 Livrables
+## Livrables
 
 1. Pipeline données météo temps réel
 2. Ensemble LSTM + XGBoost

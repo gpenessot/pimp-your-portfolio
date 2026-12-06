@@ -1,8 +1,8 @@
-# ⚙️ Data Quality Platform
+# 14 · Data quality platform
 
 > Plateforme de monitoring automatisé pour éliminer les erreurs de qualité données.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : Les équipes data passent **40% de leur temps** à débugger des problèmes de qualité de données.
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 - **Sources** : Vos propres projets data (réutilisation des autres projets du repo)
 - **Simulation** : Générateur Python de datasets avec anomalies injectées
@@ -21,7 +21,7 @@
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 | Métrique | Objectif |
 |----------|----------|
@@ -32,7 +32,7 @@
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **Profiling** : ydata-profiling
 - **Testing** : Great Expectations, Soda
@@ -42,7 +42,7 @@
 
 ---
 
-## 📦 Structure
+## Structure
 
 ```
 14-data-quality-platform/
@@ -55,7 +55,7 @@
 
 ---
 
-## 💡 Techniques Clés
+## Techniques clés
 
 **Profiling automatique** :
 - Rapport statistique à chaque nouvelle ingestion
@@ -71,7 +71,7 @@
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [Great Expectations Docs](https://docs.greatexpectations.io/)
 - [Evidently AI Docs](https://docs.evidentlyai.com/)

@@ -1,8 +1,8 @@
-# ⚙️ Streaming Bluesky Analytics
+# 13 · Streaming Bluesky analytics
 
 > Pipeline temps réel de sentiment analysis sur les tendances Bluesky.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : Analyser les tendances sociales nécessite du traitement en flux continu, pas des snapshots.
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 - **Source streaming** : [Bluesky Jetstream](https://docs.bsky.app/docs/advanced-guides/firehose) — WebSocket public, sans authentification requise
 - **Volume** : ~300-500 événements/seconde sur le firehose complet, filtrable par keywords
@@ -20,7 +20,7 @@
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 | Métrique | Objectif |
 |----------|----------|
@@ -31,7 +31,7 @@
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **Streaming** : Apache Kafka, Apache Spark Streaming
 - **ML** : scikit-learn, TensorFlow
@@ -41,7 +41,7 @@
 
 ---
 
-## 📦 Structure
+## Structure
 
 ```
 13-streaming-bluesky-analytics/
@@ -54,7 +54,7 @@
 
 ---
 
-## 💡 Techniques Clés
+## Techniques clés
 
 **Architecture streaming** :
 - Producer Kafka pour découpler ingestion et traitement
@@ -67,7 +67,7 @@
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [Bluesky Jetstream Docs](https://docs.bsky.app/docs/advanced-guides/firehose)
 - [Apache Kafka Quickstart](https://kafka.apache.org/quickstart)

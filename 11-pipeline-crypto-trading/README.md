@@ -1,8 +1,8 @@
-# ⚙️ Pipeline Crypto Trading
+# 11 · Pipeline crypto trading
 
 > Pipeline robuste pour collecter et servir les données de 50+ cryptomonnaies en temps réel.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : Analyser les cryptos nécessite des données temps réel multi-sources fiables.
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 - **Source principale** : [CoinGecko API](https://www.coingecko.com/en/api) (gratuit)
 - **Historique** : [Binance API](https://binance-docs.github.io/apidocs/) (gratuit)
@@ -21,7 +21,7 @@
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 | Métrique | Objectif |
 |----------|----------|
@@ -32,7 +32,7 @@
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **Orchestration** : Apache Airflow
 - **Storage** : PostgreSQL + Parquet
@@ -42,7 +42,7 @@
 
 ---
 
-## 📦 Structure
+## Structure
 
 ```
 11-pipeline-crypto-trading/
@@ -55,7 +55,7 @@
 
 ---
 
-## 💡 Techniques Clés
+## Techniques clés
 
 **Orchestration** :
 - DAGs Airflow avec retry logic et alertes
@@ -71,7 +71,7 @@
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [CoinGecko API Docs](https://www.coingecko.com/en/api/documentation)
 - [Binance API Docs](https://binance-docs.github.io/apidocs/)

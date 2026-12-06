@@ -1,8 +1,8 @@
-# 🔒 Détection de Fraude Bancaire Temps Réel
+# 02 · Détection de fraude bancaire en temps réel
 
 > Détecter 95% des fraudes en < 50ms pour protéger 2M€ de pertes annuelles.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : La banque subit **2M€ de pertes annuelles** dues à la fraude.
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 - **Source** : [Credit Card Fraud Detection - Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 - **Volume** : 284,807 transactions sur 2 jours
@@ -22,7 +22,7 @@
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 | Métrique | Objectif |
 |----------|----------|
@@ -33,7 +33,7 @@
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **ML** : XGBoost, imbalanced-learn (SMOTE), scikit-learn
 - **API** : FastAPI + Redis (cache)
@@ -42,7 +42,7 @@
 
 ---
 
-## 📦 Structure
+## Structure
 
 ```
 02-fraud-detection-banking/
@@ -55,7 +55,7 @@
 
 ---
 
-## 💡 Techniques Clés
+## Techniques clés
 
 **Gestion déséquilibre** :
 - SMOTE (oversampling minoritaire)
@@ -69,7 +69,7 @@
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [Credit Card Fraud - Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 - [Imbalanced-learn docs](https://imbalanced-learn.org/)
