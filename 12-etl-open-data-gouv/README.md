@@ -1,8 +1,8 @@
-# ⚙️ ETL Open Data Gouvernement
+# 12 · ETL open data gouvernement
 
 > Data warehouse unifié pour centraliser et explorer 50+ datasets publics français.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : Les données publiques sont éparpillées sur des portails hétérogènes et mal formatées.
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 - **Sources** :
   - [data.gouv.fr API](https://www.data.gouv.fr/api/1/) — base endpoint (`/api/1/`)
@@ -23,7 +23,7 @@
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 | Métrique | Objectif |
 |----------|----------|
@@ -34,7 +34,7 @@
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **ETL** : Python, Airbyte
 - **Storage** : DuckDB
@@ -44,7 +44,7 @@
 
 ---
 
-## 📦 Structure
+## Structure
 
 ```
 12-etl-open-data-gouv/
@@ -57,7 +57,7 @@
 
 ---
 
-## 💡 Techniques Clés
+## Techniques clés
 
 **Ingestion générique** :
 - Détection automatique du format source
@@ -71,7 +71,7 @@
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [data.gouv.fr — Guide API](https://guides.data.gouv.fr/api-de-data.gouv.fr/prise-en-main)
 - [Great Expectations Docs](https://docs.greatexpectations.io/)

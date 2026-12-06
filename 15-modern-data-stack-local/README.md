@@ -1,8 +1,8 @@
-# ⚙️ Modern Data Stack Local
+# 15 · Modern data stack local
 
 > Stack data moderne complète tournant sur un laptop — les outils du marché sans le cloud.
 
-## 📊 Problématique Business
+## Problématique
 
 **Contexte** : Apprendre la data engineering nécessite d'expérimenter avec les outils réels du marché.
 
@@ -12,7 +12,7 @@
 
 ---
 
-## 🗂️ Dataset
+## Données
 
 - **NYC Taxi** : [TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
 - **E-commerce** : [Brazilian Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
@@ -21,7 +21,7 @@
 
 ---
 
-## 🎯 Critères de Réussite
+## Critères de réussite
 
 | Métrique | Objectif |
 |----------|----------|
@@ -32,7 +32,7 @@
 
 ---
 
-## 🛠️ Stack
+## Stack
 
 - **Orchestration** : Apache Airflow
 - **ETL** : Python, pandas
@@ -43,7 +43,7 @@
 
 ---
 
-## 📦 Structure
+## Structure
 
 ```
 15-modern-data-stack-local/
@@ -56,7 +56,7 @@
 
 ---
 
-## 💡 Techniques Clés
+## Techniques clés
 
 **Infrastructure as code** :
 - Docker Compose pour orchestrer Airflow + PostgreSQL
@@ -73,7 +73,7 @@
 
 ---
 
-## 📚 Ressources
+## Ressources
 
 - [dbt Docs](https://docs.getdbt.com/)
 - [Apache Airflow Docs](https://airflow.apache.org/docs/)

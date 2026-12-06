@@ -1,26 +1,26 @@
-# 📈 Attribution Marketing Multi-Touch
+# 08 · Attribution marketing multi-touch
 
 > Modèle d'attribution pour optimiser 500k€ de budget marketing annuel.
 
-## 📊 Problématique
+## Problématique
 
 **Contexte** : L'entreprise dépense sur Google, Facebook, email sans savoir **ce qui convertit**.
 
 **Objectif** : Modèle d'attribution pour optimiser le budget et +20% ROAS.
 
-## 🗂️ Dataset
+## Données
 
 - **Source** : [Multi-Channel Marketing - Kaggle](https://www.kaggle.com/datasets/sudhanshu2198/multi-channel-marketing-data)
 - **Volume** : 500k user journeys
 - **Canaux** : Paid search, social, email, organic
 
-## 🛠️ Stack
+## Stack
 
 - pandas (customer journey)
 - scipy (optimization budget)
 - Power BI (dashboard marketing)
 
-## 🎯 Modèles Attribution
+## Modèles d'attribution
 
 1. First click
 2. Last click

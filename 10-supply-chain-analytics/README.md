@@ -1,8 +1,8 @@
-# 📦 Supply Chain Analytics
+# 10 · Supply chain analytics
 
 > Optimiser stock : -15% ruptures, -30% surstocks, +5M€ économies.
 
-## 📊 Problématique
+## Problématique
 
 **Contexte** : Le distributeur subit **15% de ruptures** et **30% de surstocks**.
 
@@ -10,20 +10,20 @@
 
 **Objectif** : Optimiser les niveaux de stock et prédire les ruptures.
 
-## 🗂️ Dataset
+## Données
 
 - **Source** : [Supply Chain Dataset - Kaggle](https://www.kaggle.com/datasets/harshsingh2209/supply-chain-dataset)
 - **Volume** : 180k commandes, 20 entrepôts
 - **Features** : Ventes, stocks, délais, saisonnalité
 
-## 🛠️ Stack
+## Stack
 
 - DuckDB (analytics SQL rapide)
 - Prophet (time series forecasting)
 - Great Tables (rapports élégants)
 - Streamlit (dashboard ops)
 
-## 🎯 KPIs
+## KPIs
 
 - Taux de service (objectif > 95%)
 - Rotation des stocks

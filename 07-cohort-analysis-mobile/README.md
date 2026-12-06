@@ -1,27 +1,27 @@
-# 📱 Analyse Cohortes Application Mobile
+# 07 · Analyse de cohortes d'une application mobile
 
 > Comprendre pourquoi 60% des utilisateurs partent après J+1 et améliorer la rétention.
 
-## 📊 Problématique
+## Problématique
 
 **Contexte** : L'app mobile perd **60% des utilisateurs après J+1**.
 
 **Objectif** : Comprendre les comportements et améliorer la rétention à 40%.
 
-## 🗂️ Dataset
+## Données
 
 - **Source** : [Mobile App User Behavior - Kaggle](https://www.kaggle.com/datasets/daniilgorev/mobile-app-user-behavior-dataset)
 - **Volume** : 100k users + events générés
 - **Events** : Install, sessions, purchases, uninstall
 
-## 🛠️ Stack
+## Stack
 
 - Polars (analyse rapide)
 - lifelines (survival analysis)
 - Marimo (notebooks interactifs)
 - plotly (viz)
 
-## 🎯 Livrables
+## Livrables
 
 1. Courbes de rétention par cohorte
 2. Segmentation comportementale (K-means)
