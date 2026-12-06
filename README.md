@@ -1,4 +1,4 @@
-![Bannière du repo](assets/github-banner.avif)
+![Pimp Your Portfolio : le point de départ pour professionnaliser vos projets data et passer au niveau production-ready](assets/github-banner.avif)
 
 # 15 Projets data pour un *Portfolio Professionnel*
 
@@ -10,7 +10,7 @@ Ton GitHub ne te vend pas, ce repo t'aide à changer ça :)
 
 - [Le problème](#le-problème)
 - [Ce que contient ce repo](#ce-que-contient-ce-repo-gratuit)
-- [Tu veux aller plus loin ?](#tu-veux-aller-plus-loin-)
+- [Comment l'utiliser](#comment-lutiliser)
 - [Qui suis-je ?](#qui-suis-je-)
 - [🔬 Data Scientist](#-data-scientist-5-projets)
   - [1. Prédiction de Churn Client - Télécoms](#1-prédiction-de-churn-client---télécoms)
@@ -31,6 +31,7 @@ Ton GitHub ne te vend pas, ce repo t'aide à changer ça :)
   - [14. Data Quality Platform](#14-data-quality-platform)
   - [15. Modern Data Stack Local](#15-modern-data-stack-local)
 - [💡 Conseils pour Réussir](#-conseils-pour-réussir)
+- [Tu veux aller plus loin ?](#tu-veux-aller-plus-loin-)
 - [🔗 Ressources Complémentaires](#-ressources-complémentaires)
 
 ---
@@ -66,27 +67,15 @@ Chaque projet inclut :
 
 ---
 
-## Tu veux aller plus loin ?
+## Comment l'utiliser
 
-Ce repo te donne des idées de projets. Mais un projet que tu inventes seul ne ressemble pas à ce qu'on te demande en poste : pas de code hérité, pas de contrainte, personne pour te dire si c'est livrable.
+1. **Choisis UN projet** qui te motive.
+2. **Crée un dépôt neuf à ton nom** et copies-y le dossier du projet (bouton `Code` → `Download ZIP`, puis copie du dossier).
+   Pas de fork : un fork affiche « forked from gpenessot/pimp-your-portfolio » et ses commits ne comptent pas dans ton graphe de contributions.
+3. **Remplace les champs à compléter** (nom, liens GitHub, LinkedIn, portfolio) par tes infos, dans ta copie.
+4. **Commence par un MVP simple**, itère, puis partage tes progrès.
 
-### [Hard Mode](https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=hard-mode)
-
-**Reprendre un projet data en vrac, le remettre en ligne, puis construire le tien.**
-
-Dix semaines. Huit sur un chantier fourni, deux sur ton propre sujet. Tu en sors avec deux dépôts publics, une application déployée, une CI verte et des notes de décision que tu peux défendre en entretien.
-
-Pour les data analysts et data scientists qui ont les bases et qui bloquent dès qu'il n'y a plus de guide.
-
-**[Candidater à Hard Mode →](https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=hard-mode-cta)**
-
-### Plutôt en autonomie ?
-
-| Ton besoin | La solution | Prix |
-|---|---|---|
-| **J'ai un week-end, je veux shipper 3 projets pros** | [ShipData, le boilerplate data](https://www.mes-formations-data.fr/formation/shipdata?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=shipdata) | 49€ |
-| **Je veux le système complet : GitHub + LinkedIn + stratégie** | [Portfolio Impactant, la formation complète](https://www.mes-formations-data.fr/formation/portfolio-impactant?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=portfolio-impactant) | 197€ |
-| **Je veux créer des apps Streamlit production-ready** | [Streamlit Unleashed, des apps que les recruteurs bookmarkent](https://www.mes-formations-data.fr/formation/streamlit-unleashed?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=streamlit-unleashed) | 297€ |
+> Ta version d'un projet vit dans ton dépôt, pas ici : n'ouvre pas de pull request avec tes infos perso sur ce repo. Les PR sont bienvenues pour corriger un lien ou ajouter un dataset ou une API.
 
 ---
 
@@ -94,8 +83,8 @@ Pour les data analysts et data scientists qui ont les bases et qui bloquent dès
 
 **Gaël Penessot**, TOP 10 Data Science France (Favikon)
 
-- 📚 Auteur "Business Intelligence avec Python" (ENI Editions, 600+ ventes)
-- 🎓 Formateur LinkedIn Learning
+- 📚 Auteur de *Business Intelligence avec Python* (ENI Éditions, 600+ ventes, 2e édition mi-décembre 2026)
+- 🎓 Formateur Python data (DataScientest, OpenClassrooms, LinkedIn Learning), jury chez Simplon
 - 💼 30k+ abonnés LinkedIn
 - 📬 Newsletter [DataGyver](https://pim.ms/t8Oupvs) : tips data chaque mois
 
@@ -643,7 +632,7 @@ flowchart LR
 Les équipes data passent 40% du temps à debugger des erreurs de qualité. Objectif : plateforme de monitoring automatisé.
 
 **📊 Dataset**
-- **Sources** : Vos propres projets data !
+- **Sources** : Tes propres projets data !
 - **Simulation** : Générateur de données avec anomalies
 - **Volume** : Multi-sources, multi-formats
 - **Tests** : Schéma, distribution, business rules
@@ -723,9 +712,9 @@ flowchart LR
 ## 💡 Conseils pour Réussir
 
 ### 🎯 Choix du Projet
-- **Alignez avec votre objectif** : startup → full-stack, entreprise → spécialisation
-- **Commencez petit** : MVP en 2 semaines, itérez ensuite
-- **Documentez tout** : choix techniques, trade-offs, apprentissages
+- **Aligne-toi sur ton objectif** : startup → full-stack, entreprise → spécialisation
+- **Commence petit** : MVP en 2 semaines, itère ensuite
+- **Documente tout** : choix techniques, trade-offs, apprentissages
 
 ### 🚀 Développement
 - **Git from day 1** : commits atomiques, branches features
@@ -737,19 +726,43 @@ flowchart LR
 - **README complet** : problème, solution, démo GIF
 - **Setup guide** : one-click install idéalement
 - **Architecture** : diagrammes avec Mermaid
-- **Blog post** : votre parcours et learnings
+- **Blog post** : ton parcours et tes learnings
 
 ### 🎤 Présentation
-- **Business first** : commencez par l'impact
-- **Démo live** : préparez une démo qui marche
-- **Code walkthrough** : montrez les parties intéressantes
-- **Lessons learned** : soyez honnête sur les difficultés
+- **Business first** : commence par l'impact
+- **Démo live** : prépare une démo qui marche
+- **Code walkthrough** : montre les parties intéressantes
+- **Lessons learned** : sois honnête sur les difficultés
 
 ### 🌟 Pour aller plus loin
-- **Contribuez** à des projets open source data
-- **Participez** aux compétitions Kaggle (top 50%)
-- **Bloguez** sur dev.to ou Medium
-- **Streamez** votre code sur Twitch/YouTube
+- **Contribue** à des projets open source data
+- **Participe** aux compétitions Kaggle (top 50%)
+- **Blogue** sur dev.to ou Medium
+- **Streame** ton code sur Twitch/YouTube
+
+---
+
+## Tu veux aller plus loin ?
+
+Ce repo te donne des idées de projets. Mais un projet que tu inventes seul ne ressemble pas à ce qu'on te demande en poste : pas de code hérité, pas de contrainte, personne pour te dire si c'est livrable.
+
+### [Hard Mode](https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=hard-mode)
+
+**Reprendre un projet data en vrac, le remettre en ligne, puis construire le tien.**
+
+Dix semaines. Huit sur un chantier fourni, deux sur ton propre sujet. Tu en sors avec deux dépôts publics, une application déployée, une CI verte et des notes de décision que tu peux défendre en entretien.
+
+Pour les data analysts et data scientists qui ont les bases et qui bloquent dès qu'il n'y a plus de guide.
+
+**[Candidater à Hard Mode →](https://www.mes-formations-data.fr/hard-mode?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=hard-mode-cta)**
+
+### Plutôt en autonomie ?
+
+| Ton besoin | La solution |
+|---|---|
+| **J'ai un week-end, je veux shipper 3 projets pros** | [ShipData, le boilerplate data](https://www.mes-formations-data.fr/formation/shipdata?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=shipdata) |
+| **Je veux le système complet : GitHub + LinkedIn + stratégie** | [Portfolio Impactant, la formation complète](https://www.mes-formations-data.fr/formation/portfolio-impactant?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=portfolio-impactant) |
+| **Je veux créer des apps Streamlit production-ready** | [Streamlit Unleashed, des apps que les recruteurs bookmarkent](https://www.mes-formations-data.fr/formation/streamlit-unleashed?utm_source=github&utm_medium=readme&utm_campaign=pimp-your-portfolio&utm_content=streamlit-unleashed) |
 
 ---
 
@@ -767,7 +780,7 @@ flowchart LR
 - [data.world](https://data.world/) - Communauté datasets
 
 ### Outils Modernes
-- [DuckDB](https://duckdb.org/) - OLAP dans votre laptop
+- [DuckDB](https://duckdb.org/) - OLAP sur ton laptop
 - [Polars](https://pola.rs/) - DataFrames ultra-rapides
 - [Marimo](https://marimo.io/) - Notebooks réactifs
 - [Evidence](https://evidence.dev/) - BI as code
@@ -781,15 +794,8 @@ flowchart LR
 
 ---
 
-**Prêt à démarrer ?** 
-1. Choisissez UN projet qui vous motive
-2. Créez votre repo GitHub
-3. Commencez par un MVP simple
-4. Itérez et améliorez
-5. Partagez vos progrès !
-
-**Besoin d'aide ?** La communauté data est bienveillante. N'hésitez pas à demander sur X/LinkedIn :)
+**Besoin d'aide ?** La communauté data est bienveillante. N'hésite pas à demander sur X ou LinkedIn :)
 
 ---
 
-*Ce guide est vivant - vos PRs sont les bienvenues pour ajouter de nouveaux datasets/APIs !*
+*Ce guide est vivant : les PR sont bienvenues pour ajouter un dataset ou une API, ou corriger un lien. Pour ta version perso d'un projet, crée ton propre dépôt (voir [Comment l'utiliser](#comment-lutiliser)).*
