@@ -347,6 +347,8 @@ git push origin main
 
 ## 👤 Auteur
 
+> ✏️ À remplacer par tes infos dans ta copie du projet. N'ouvre pas de pull request avec ces changements sur le dépôt d'origine.
+
 **Votre Nom**
 - GitHub : [@votre-username](https://github.com/votre-username)
 - LinkedIn : [Votre Profil](https://linkedin.com/in/votre-profil)
