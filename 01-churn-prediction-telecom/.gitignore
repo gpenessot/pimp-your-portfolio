@@ -20,10 +20,17 @@ wheels/
 .installed.cfg
 *.egg
 
-# Virtual Environment
+# Virtual Environments
+.venv/
 venv/
 env/
 ENV/
+
+# Testing & Linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
 # Jupyter Notebook
 .ipynb_checkpoints
@@ -55,9 +62,6 @@ mlruns/
 # Logs
 *.log
 logs/
-
-# Docker
-.dockerignore
 
 # Streamlit
 .streamlit/secrets.toml
