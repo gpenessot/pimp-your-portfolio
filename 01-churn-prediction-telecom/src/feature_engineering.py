@@ -1,89 +1,93 @@
-"""
-Feature Engineering pour la prédiction de churn
-"""
+"""Feature engineering et prétraitement pour la prédiction de churn."""
+
 import pandas as pd
-import numpy as np
-from typing import Tuple
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import OneHotEncoder
+
+from src.config import BINARY_SERVICE_COLS, TARGET_COL
 
 
 def create_features(df: pd.DataFrame) -> pd.DataFrame:
-    """
-    Créé des features custom pour améliorer la prédiction
+    """Crée des features métier sans muter le DataFrame d'entrée.
 
     Args:
-        df: DataFrame avec colonnes brutes
+        df: DataFrame contenant les colonnes brutes du dataset Telco Churn.
 
     Returns:
-        DataFrame avec features additionnelles
+        Copie du DataFrame enrichie de nouvelles features.
     """
-    df = df.copy()
+    result = df.copy()
 
-    # 1. Ratio prix/ancienneté (indicateur augmentation)
-    df['price_tenure_ratio'] = df['MonthlyCharges'] / (df['tenure'] + 1)
+    # 1. Ratio prix mensuel / ancienneté (sensibilité au coût chez les nouveaux clients)
+    result["price_tenure_ratio"] = result["MonthlyCharges"] / (result["tenure"] + 1)
 
-    # 2. Engagement services (nombre de services souscrits)
-    service_cols = [
-        'PhoneService', 'InternetService', 'OnlineSecurity',
-        'OnlineBackup', 'DeviceProtection', 'TechSupport',
-        'StreamingTV', 'StreamingMovies'
-    ]
-    df['total_services'] = (df[service_cols] == 'Yes').sum(axis=1)
+    # 2. Engagement services : services binaires ("Yes") + accès Internet ("DSL" ou "Fiber optic")
+    available_binary_cols = [col for col in BINARY_SERVICE_COLS if col in result.columns]
+    binary_count = (result[available_binary_cols] == "Yes").sum(axis=1)
+    has_internet = (result["InternetService"] != "No").astype(int)
+    result["total_services"] = binary_count + has_internet
 
-    # 3. Has internet mais pas de protection
-    df['internet_no_protection'] = (
-        (df['InternetService'] != 'No') &
-        (df['OnlineSecurity'] == 'No') &
-        (df['TechSupport'] == 'No')
+    # 3. Client Internet sans sécurité ni support technique (segment à fort churn)
+    result["internet_no_protection"] = (
+        (result["InternetService"] != "No")
+        & (result["OnlineSecurity"] == "No")
+        & (result["TechSupport"] == "No")
     ).astype(int)
 
-    # 4. Segmentation ancienneté
-    df['tenure_segment'] = pd.cut(
-        df['tenure'],
-        bins=[0, 12, 24, 60, 100],
-        labels=['<1yr', '1-2yr', '2-5yr', '>5yr']
+    # 4. Segmentation de l'ancienneté (gère tenure == 0 et tenure > 100 sans NaN)
+    result["tenure_segment"] = pd.cut(
+        result["tenure"],
+        bins=[-1, 12, 24, 60, float("inf")],
+        labels=["<1yr", "1-2yr", "2-5yr", ">5yr"],
     )
 
-    # 5. Senior avec dependents (segment fragile)
-    df['senior_with_dependents'] = (
-        (df['SeniorCitizen'] == 1) &
-        (df['Dependents'] == 'Yes')
+    # 5. Senior avec personnes à charge
+    result["senior_with_dependents"] = (
+        (result["SeniorCitizen"] == 1) & (result["Dependents"] == "Yes")
     ).astype(int)
 
-    return df
+    return result
 
 
-def preprocess_data(
+def clean_raw_data(df: pd.DataFrame) -> pd.DataFrame:
+    """Nettoie les anomalies connues du CSV brut (compatible pandas 2.x et 3.x)."""
+    cleaned = df.copy()
+    # Dans le dataset IBM, les clients avec tenure == 0 ont un espace blanc dans TotalCharges
+    cleaned["TotalCharges"] = pd.to_numeric(cleaned["TotalCharges"], errors="coerce").fillna(0.0)
+    return cleaned
+
+
+def prepare_features_and_target(
     df: pd.DataFrame,
-    target_col: str = 'Churn'
-) -> Tuple[pd.DataFrame, pd.Series]:
+    target_col: str = TARGET_COL,
+) -> tuple[pd.DataFrame, pd.Series]:
+    """Nettoie le dataset, extrait la cible et génère les features métier.
+
+    L'encodage des variables catégorielles n'est volontairement PAS fait ici :
+    il doit être fitté uniquement sur le jeu d'entraînement via `build_preprocessor`
+    dans un Pipeline scikit-learn pour éviter tout data leakage et garantir le même
+    schéma de colonnes en inférence API.
     """
-    Prétraitement complet des données
-
-    Args:
-        df: DataFrame brut
-        target_col: Nom de la colonne target
-
-    Returns:
-        X: Features preprocessed
-        y: Target
-    """
-    df = df.copy()
-
-    # Gestion TotalCharges (parfois string avec espaces)
-    df['TotalCharges'] = pd.to_numeric(df['TotalCharges'], errors='coerce')
-    df['TotalCharges'].fillna(0, inplace=True)
-
-    # Encoder target (Yes → 1, No → 0)
-    y = (df[target_col] == 'Yes').astype(int)
-
-    # Drop target et customerID
-    X = df.drop(columns=[target_col, 'customerID'], errors='ignore')
-
-    # Feature engineering
+    cleaned = clean_raw_data(df)
+    y = (cleaned[target_col] == "Yes").astype(int)
+    X = cleaned.drop(columns=[target_col, "customerID"], errors="ignore")
     X = create_features(X)
-
-    # Encoder variables catégorielles
-    categorical_cols = X.select_dtypes(include=['object', 'category']).columns
-    X = pd.get_dummies(X, columns=categorical_cols, drop_first=True)
-
     return X, y
+
+
+def build_preprocessor(X: pd.DataFrame) -> ColumnTransformer:
+    """Construit un ColumnTransformer prêt pour un Pipeline entraînement + inférence."""
+    categorical_cols = X.select_dtypes(include=["object", "category", "string"]).columns.tolist()
+    numerical_cols = [col for col in X.columns if col not in categorical_cols]
+
+    return ColumnTransformer(
+        transformers=[
+            (
+                "cat",
+                OneHotEncoder(handle_unknown="ignore", drop="if_binary", sparse_output=False),
+                categorical_cols,
+            ),
+            ("num", "passthrough", numerical_cols),
+        ],
+        verbose_feature_names_out=False,
+    )

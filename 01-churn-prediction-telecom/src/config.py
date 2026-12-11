@@ -1,29 +1,28 @@
-"""
-Configuration pour le projet Churn Prediction
-"""
+"""Configuration centrale pour le projet Churn Prediction."""
+
 from pathlib import Path
 
 # Paths
-PROJECT_ROOT = Path(__file__).parent.parent
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJECT_ROOT / "data"
 RAW_DATA_DIR = DATA_DIR / "raw"
 PROCESSED_DATA_DIR = DATA_DIR / "processed"
 MODELS_DIR = PROJECT_ROOT / "models"
 
 # Data
-DATA_FILE = "telco_churn.csv"
+DATA_FILE = "WA_Fn-UseC_-Telco-Customer-Churn.csv"
 TARGET_COL = "Churn"
 
 # Features
 NUMERICAL_FEATURES = [
     "tenure",
     "MonthlyCharges",
-    "TotalCharges"
+    "TotalCharges",
+    "SeniorCitizen",
 ]
 
 CATEGORICAL_FEATURES = [
     "gender",
-    "SeniorCitizen",
     "Partner",
     "Dependents",
     "PhoneService",
@@ -37,7 +36,18 @@ CATEGORICAL_FEATURES = [
     "StreamingMovies",
     "Contract",
     "PaperlessBilling",
-    "PaymentMethod"
+    "PaymentMethod",
+]
+
+BINARY_SERVICE_COLS = [
+    "PhoneService",
+    "MultipleLines",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
 ]
 
 # Model
@@ -53,7 +63,7 @@ XGBOOST_PARAMS = {
     "n_estimators": 200,
     "objective": "binary:logistic",
     "eval_metric": "logloss",
-    "scale_pos_weight": 3,  # Gestion déséquilibre (73.5/26.5)
+    "scale_pos_weight": 3,  # Gestion déséquilibre (~73.5 % / 26.5 %)
     "random_state": RANDOM_STATE,
 }
 
